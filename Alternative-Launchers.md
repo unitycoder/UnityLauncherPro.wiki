@@ -1,0 +1,10 @@
+- (macOS) https://github.com/ryanslikesocool/Unity-Hub-Swift
+- (not updated) https://github.com/hagish/unity-launcher
+- (not updated) https://github.com/HolyShovelSoft/UnityLauncher
+- (not updated) https://github.com/Invertex/Unity-Version-Launcher
+- (for CI? not updated) https://github.com/HenrikPoulsen/UnityLauncher
+- (not updated) https://github.com/rinsyan0518/unity-launcher
+- (not updated) https://github.com/nickgravelyn/UnityLauncher
+- (not updated) https://github.com/firestack/UnityMultiLauncher
+- (not updated) https://github.com/JulianDeclercq/Unity-Version-Launcher
+- (not updated) https://github.com/QwertyQaz414/UnityLauncher
