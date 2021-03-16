@@ -14,4 +14,6 @@ Instructions
 - Show projects that don't exist on disk : List in recent projects, even if the project folder is missing (useful for remembering where you had the project that was moved elsewhere in folders)
 - Allow single instance only : Activates already running instance, instead of starting new exe (not working if app is minimized in taskbar)
 - Ask name for New Project : If disabled, uses automatic quick project naming
+- Streamer mode : Hide project names and folders (if you are recording your desktop view for example)
+- Show current target platform : Shows platform column in project list
 - Root Folder for New Projects : When you click &quot;Create Project&quot; in main page, new project is generated under this path+UnityVersion (eg. /2017a/)
