@@ -6,7 +6,7 @@ Instructions
 
 ### Optional Settings
 - Minimize to tray : When window is minimized, hides application into taskbar icon area
-- Register Explorer context menu : Install registry entry for Explorer context menu
+- Register Explorer context menu : Install registry entry for Explorer context menu (Recommended, it helps a lot)
 - Close after opening project : Closes launcher after running project (not really useful)
 - Close after launching from Explorer : Close launcher after running from commandline or Explorer (recommended)
 - Show commandline arguments column : Shows olumn for custom project commandline params
