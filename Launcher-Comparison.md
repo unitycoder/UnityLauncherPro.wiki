@@ -24,6 +24,8 @@ Unity Hub vs UnityLauncherPro
 |View last build report|❌|✅||
 |Unity Learn tutorials & projects|✅|❌||
 |Project templates|✅|❌|HDRP, URP, Starter templates|
+|Streamer Mode|❌|✅|Hides project folders and names|
+|Easy project upgrade|❌|✅|Launcher offers next higher Unity version|
 
 
 
