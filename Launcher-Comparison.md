@@ -5,9 +5,21 @@ Unity Hub vs UnityLauncherPro
 |Explorer integration|❌|✅|Right click in Explorer folder to open project|
 |WebGL server startup|❌|✅|Start webgl server for selected project|
 |Portable, single exe|❌|✅|No need to install|
-|||||
-|||||
-|||||
+|Startup time|?|?|Lower is better|
+|Keyboard accessibility|❌|✅|Can navigate and search projects without using mouse|
+|Commandline support|?|✅|For launching projects|
+|1-click create new project|❌|✅|With selected unity version|
+|1-click open ADB logcat|❌|✅||
+|1-click browse Editor logs folder|❌|✅||
+|1-click browse Crash logs folder|❌|✅||
+|1-click browse AssetStore folder|❌|✅||
+|Shortcut key for terminating Unity|❌|✅|If unity hangs, press alt+q to kill selected Unity.exe|
+|Easy project version copy|❌|✅|Copy unity version from selected project|
+|Easy project path copy|❌|✅|Copy project folder path from selected project|
+|Show missing projects|❌|✅|Displays project even if its folder has been moved/removed|
+|Show GIT branch|❌|✅||
+|Custom commandline arguments for project|✅*|✅|*Hub: Args not visible in the main window|
+
 
 
 -----------------------------------------
