@@ -7,7 +7,8 @@ Unity Hub vs UnityLauncherPro
 |Portable, single exe|❌|✅|No need to install|
 |Startup time|?|?|Lower is better|
 |CPU usage|?|?|Lower is better|
-|Disk usage|?|?|Lower is better|
+|Disk usage|+506 MB|0.216 MB|Lower is better|
+|Files|+309|1|How many files in total. Lower is better|
 |Keyboard accessibility|❌|✅|Can navigate and search projects without using mouse|
 |Commandline support|?|✅|For launching projects|
 |1-click create new project|❌|✅|With selected unity version|
