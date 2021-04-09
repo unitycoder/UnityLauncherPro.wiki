@@ -17,3 +17,4 @@ Instructions
 - Streamer mode : Hide project names and folders (if you are recording your desktop view for example)
 - Show current target platform : Shows platform column in project list
 - Root Folder for New Projects : When you click &quot;Create Project&quot; in main page, new project is generated under this path+UnityVersion (eg. /2017a/)
+- WebGL Relative Build Path (inside Builds/) : For running webgl server on selected project, you can set additional folder where your webgl builds usually are, so that browser will automatically open the build index.html
