@@ -12,7 +12,7 @@ Unity Hub vs UnityLauncherPro
 |Disk usage|+506 MB|0.216 MB|Lower is better|
 |Files|+309|1|How many files in total. Lower is better|
 |Keyboard accessibility|❌|✅|Can navigate and search projects without using mouse|
-|Commandline support|?|✅|For launching projects|
+|Commandline support|?|✅|For launching projects from batch files|
 |1-click create new project|❌|✅|With selected unity version|
 |1-click open ADB logcat|❌|✅||
 |1-click browse Editor logs folder|❌|✅||
