@@ -28,6 +28,8 @@ Unity Hub vs UnityLauncherPro
 |Project templates|✅|❌|HDRP, URP, Starter templates|
 |Streamer Mode|❌|✅|Hides project folders and names|
 |Easy project upgrade|❌|✅|Launcher offers next higher Unity version|
+|Start web server|❌|✅|Launches web server to view webgl builds locally|
+|1-click browse persistentDataPath|❌|✅|Opens Application.persistentDataPath folder for selected project|
 
 
 
