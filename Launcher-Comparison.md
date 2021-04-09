@@ -32,6 +32,9 @@ Unity Hub vs UnityLauncherPro
 |Streamer Mode|❌|✅|Hides project folders and names|
 |Easy project upgrade|❌|✅|Launcher offers next higher Unity version|
 |1-click browse persistentDataPath|❌|✅|Opens Application.persistentDataPath folder for selected project|
+|Auto-updater|✅|❌||
+|Installer|✅|❌||
+|Uninstaller|✅|❌||
 
 
 
