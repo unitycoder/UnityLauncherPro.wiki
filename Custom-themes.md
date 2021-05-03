@@ -1,4 +1,4 @@
-You can enable custom theme colors from Settings tab:<br>
+You can enable custom theme colors from Settings tab: *Only in source code version, not in the latest build yet*<br>
 ![image](https://user-images.githubusercontent.com/5438317/116921405-9e6f6000-ac5c-11eb-9c55-c748e3cc0a4d.png)<br>
 Note: Theme file(s) should be placed in the same folder with the exe.
 
