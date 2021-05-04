@@ -5,7 +5,8 @@ Note: Theme file(s) should be placed in the same folder with the exe.
 ## How to create your own theme
 
 Copy paste the default colors below into yourtheme.ini<br>
-Then modify those html colors, and apply theme from Settings tab.
+Then modify those html hex colors, and apply theme from Settings tab. <br>
+NOTE: colors are in this order #FF112233 > FF = Alpha, 11 = Red, 22 = Green, 33 = Blue
 
 ## Theme file structure
 
