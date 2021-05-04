@@ -24,9 +24,9 @@ Unity Hub vs UnityLauncherPro
 |Show missing projects|❌|✅|Displays project even if its folder has been moved/removed|
 |Show GIT branch|❌|✅||
 |Custom commandline arguments for project|✅*|✅|*Hub: Args not visible in the main window|
-|View Unity release notes|❌|✅|One click|
+|View Unity release notes|❌|✅|1-click|
 |View list of all unity releases|❌|✅|old and new|
-|View last build report|❌|✅||
+|View last build report|❌|✅|1-click|
 |Unity Learn tutorials & projects|✅|❌||
 |Project templates|✅|❌|HDRP, URP, Starter templates|
 |Streamer Mode|❌|✅|Hides project folders and names|
