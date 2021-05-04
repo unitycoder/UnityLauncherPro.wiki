@@ -35,7 +35,7 @@ Unity Hub vs UnityLauncherPro
 |Auto-updater|✅|❌||
 |Installer|✅|❌||
 |Uninstaller|✅|❌||
-|Custom styles|❌|Soon|Customize colors for the window/UI|
+|Custom styles|❌|✅|Customize colors for the window/UI|
 
 
 
