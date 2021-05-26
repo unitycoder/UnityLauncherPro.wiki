@@ -36,6 +36,7 @@ Unity Hub vs UnityLauncherPro
 |Installer|✅|❌||
 |Uninstaller|✅|❌||
 |Custom styles|❌|✅|Customize colors for the window/UI|
+|Platform selection|✅*|✅|Hub doesn't display current platform in the list|
 
 
 
