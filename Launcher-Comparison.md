@@ -3,7 +3,6 @@ Unity Hub vs UnityLauncherPro
 |Feature|UnityHub|LauncherPro|Info|
 |---|:---:|:---:|---|
 |Explorer integration|❌|✅|Right click in Explorer folder to open project|
-|WebGL server startup|❌|✅|Launches web server to view WebGL builds locally|
 |Portable, single exe|❌|✅|No need to install|
 |Startup time|?|?|Lower is better|
 |CPU usage|?|?|Lower is better|
@@ -36,6 +35,7 @@ Unity Hub vs UnityLauncherPro
 |Installer|✅|❌||
 |Uninstaller|✅|❌||
 |Custom styles|❌|✅|Customize colors for the window/UI|
+|WebGL server startup|❌|✅|Launches web server to view WebGL builds locally|
 |Platform selection|✅*|✅|Hub doesn't display current platform in the list|
 
 
