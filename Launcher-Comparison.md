@@ -13,7 +13,7 @@ Unity Hub vs UnityLauncherPro
 |Keyboard accessibility|❌|✅|Can navigate and search projects without using mouse|
 |Commandline support|?|✅|For launching projects from batch files|
 |1-click create new project|❌|✅|With selected unity version|
-|1-click open ADB logcat|❌|✅||
+|1-click open ADB logcat|❌|✅|With console colors|
 |1-click browse Editor logs folder|❌|✅||
 |1-click browse Crash logs folder|❌|✅||
 |1-click browse AssetStore folder|❌|✅||
