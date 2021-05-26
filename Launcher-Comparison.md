@@ -36,7 +36,7 @@ Unity Hub vs UnityLauncherPro
 |Uninstaller|✅|❌||
 |Custom styles|❌|✅|Customize colors for the window/UI|
 |WebGL server startup|❌|✅|Launches web server to view WebGL builds locally|
-|Platform selection|✅*|✅|Hub doesn't display current platform in the list|
+|Platform (buildTarget) selection|✅*|✅|Hub doesn't display current platform in the list|
 
 
 
