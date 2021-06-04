@@ -27,7 +27,7 @@ Unity Hub vs UnityLauncherPro
 |View list of all unity releases|❌|✅|old and new|
 |View last build report|❌|✅|1-click|
 |Unity Learn tutorials & projects|✅|❌||
-|Project templates|✅|❌|HDRP, URP, Starter templates|
+|Project templates|✅|✅|HDRP, URP, Starter templates|
 |Streamer Mode|❌|✅|Hides project folders and names|
 |Easy project upgrade|❌|✅|Launcher offers next higher Unity version|
 |1-click browse persistentDataPath|❌|✅|Opens Application.persistentDataPath folder for selected project|
