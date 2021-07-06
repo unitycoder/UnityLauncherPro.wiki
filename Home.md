@@ -4,6 +4,9 @@ Instructions
 - After first run, you need to set "Unity Installation Parent Folders". This is list of folders, under which you have Unity's installed. (launcher will search each folder for Unity editor.exe)
 - For example, if you have installed your Unity versions under "c:\Program Files\" browse and add that folder
 
+### Special Keys
+- ESC = Clear search
+
 ### Optional Settings
 - Minimize to tray : When window is minimized, hides application into taskbar icon area
 - Register Explorer context menu : Install registry entry for Explorer context menu (Recommended, it helps a lot)
