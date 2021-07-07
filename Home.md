@@ -5,7 +5,12 @@ Instructions
 - For example, if you have installed your Unity versions under "c:\Program Files\" browse and add that folder
 
 ### Special Keys
-- ESC = Clear search
+- Return/Enter: Open selected project
+- ESC: Clear search
+- F5: Depends on current tab. Refresh project/editor/updates list.
+- F2: Rename project (only if enabled in settings)
+- Alt+E : Open Explorer for current project folder
+- ALT+Q : Kill selected project Unity (if launched from here)
 
 ### Optional Settings
 - Minimize to tray : When window is minimized, hides application into taskbar icon area
