@@ -40,6 +40,7 @@ Unity Hub vs UnityLauncherPro
 |No tracking|❌|✅|No calling home|
 |Dark theme|✅*|✅|Coming in Unity beta hub|
 |Custom color themes|❌|✅||
+|Language selection|✅|❌||
 
 
 
