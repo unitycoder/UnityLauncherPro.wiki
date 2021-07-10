@@ -38,6 +38,8 @@ Unity Hub vs UnityLauncherPro
 |WebGL server startup|❌|✅|Launches web server to view WebGL builds locally|
 |Platform (buildTarget) selection|✅*|✅|Hub doesn't display current platform in the list|
 |No tracking|❌|✅|No calling home|
+|Dark theme|✅*|✅|Coming in Unity beta hub|
+|Custom color themes|❌|✅||
 
 
 
