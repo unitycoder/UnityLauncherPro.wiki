@@ -1,4 +1,4 @@
-Instructions
+# Instructions
 
 ### Setup
 - After first run, you need to set "Unity Installation Parent Folders". This is list of folders, under which you have Unity's installed. (launcher will search each folder for Unity editor.exe)
