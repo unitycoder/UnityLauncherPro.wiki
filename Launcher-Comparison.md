@@ -39,7 +39,7 @@ Unity Hub vs UnityLauncherPro
 |Platform (buildTarget) selection|✅*|✅|Hub doesn't display current platform in the list|
 |No tracking|❌|✅|No calling home|
 |Dark theme|✅*|✅|*Coming in Unity beta hub|
-|Custom color themes|❌|✅||
+|Custom color themes|❌|✅|[Themes info](https://github.com/unitycoder/UnityLauncherPro/wiki/Custom-themes)|
 |Language selection|✅|❌||
 
 
