@@ -1,4 +1,4 @@
-Unity Hub vs UnityLauncherPro
+Unity Hub 2.x vs UnityLauncherPro
 
 |Feature|UnityHub|LauncherPro|Info|
 |---|:---:|:---:|---|
