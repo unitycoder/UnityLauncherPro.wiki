@@ -27,6 +27,7 @@
 - Load custom theme : You can set your custom theme file here https://github.com/unitycoder/UnityLauncherPro/wiki/Custom-themes
 - WebGL Relative Build Path (inside Builds/) : For running webgl server on selected project, you can set additional folder where your webgl builds usually are, so that browser will automatically open the build index.html
 - Root Folder for New Projects : When you click &quot;Create Project&quot; in main page, new project is generated under this path+UnityVersion (eg. /2017a/)
-
 - Enable platform selection : enables dropdown in the project list to switch platform
 - Run this app automatically on startup : adds registry entry to run at start
+- Date format: set your custom date formatting string here (textbox is colored red, if its invalid) See [reference](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
+- Use human friendly last modified date: Displays last modified date as "9 minutes ago, 2 days ago" etc.
