@@ -102,3 +102,6 @@ ThemeStatusText=#FFA6A6A6
 ThemeDropDownBorderBorderBrush=#FFE8E8E8
 ThemeDropDownBorderBackground=#FFD1D1D1
 ```
+
+### Tools
+- Invert HTML colors within text https://jsfiddle.net/unitycoder/chx0gvsm/
