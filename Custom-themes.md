@@ -103,5 +103,9 @@ ThemeDropDownBorderBorderBrush=#FFE8E8E8
 ThemeDropDownBorderBackground=#FFD1D1D1
 ```
 
+### Example (inverted colors theme)
+![image](https://user-images.githubusercontent.com/5438317/134733319-6add9bf5-cb76-4c5d-a592-2c697da5ed23.png)
+
+
 ### Tools
 - Invert HTML colors within text https://jsfiddle.net/unitycoder/chx0gvsm/
