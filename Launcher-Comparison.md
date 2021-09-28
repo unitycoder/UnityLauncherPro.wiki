@@ -41,6 +41,7 @@ Unity Hub 2.x vs UnityLauncherPro
 |Dark theme|✅*|✅|*Coming in Unity beta hub|
 |Custom color themes|❌|✅|[Themes info](https://github.com/unitycoder/UnityLauncherPro/wiki/Custom-themes)|
 |Language selection|✅|❌||
+|Human friendly last modified date|✅|✅||
 |Custom last modified date format|❌|✅||
 |Minimize to tray on autostart|❌|✅||
 |Show project count per Unity version|❌|✅||
