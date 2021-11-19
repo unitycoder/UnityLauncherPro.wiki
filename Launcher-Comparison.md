@@ -45,6 +45,7 @@ Unity Hub 2.x vs UnityLauncherPro
 |Custom last modified date format|❌|✅||
 |Minimize to tray on autostart|❌|✅||
 |Show project count per Unity version|❌|✅||
+|Launcher locks the project folder|✅|❌|Then cannot delete that folder, until close Hub|
 
 
 -----------------------------------------
