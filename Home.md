@@ -33,3 +33,6 @@
 - Run this app automatically on startup : adds registry entry to run at start
 - Date format: set your custom date formatting string here (textbox is colored red, if its invalid) See [reference](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
 - Use human friendly last modified date: Displays last modified date as "9 minutes ago, 2 days ago" etc.
+- Project name:
+    - [x] Folder or ProjectName.txt : Takes project title from project folder, or from if ProjectSettings/ProjectName.txt if it exists
+    - [ ] Settings ProductName : Takes project title from Project player settings ProductName field
