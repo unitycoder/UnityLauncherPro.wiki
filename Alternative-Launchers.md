@@ -9,3 +9,4 @@
 - (not updated) https://github.com/JulianDeclercq/Unity-Version-Launcher
 - (not updated) https://github.com/QwertyQaz414/UnityLauncher
 - (powershell) https://github.com/microsoft/unitysetup.powershell
+- (c++, updated 2021) https://github.com/Ravbug/UnityHubNative
