@@ -1,4 +1,4 @@
-- (macOS, not updated) https://github.com/ryanslikesocool/Unity-Hub-Swift
+- (macOS, updated 2020) https://github.com/ryanslikesocool/Unity-Hub-Swift
 - (not updated) https://github.com/hagish/unity-launcher
 - (not updated) https://github.com/HolyShovelSoft/UnityLauncher
 - (not updated) https://github.com/Invertex/Unity-Version-Launcher
