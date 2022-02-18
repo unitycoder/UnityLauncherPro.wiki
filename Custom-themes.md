@@ -18,7 +18,6 @@ Lines with # as first character are skipped as comments<br>
 ### Default theme colors:
 ```
 # UnityLauncherPro default skin colors
-# UnityLauncherPro default skin colors
 ThemeDarkestBackground=#FF121212
 ThemeDarkMenuBar=#FF0C0C0C
 ThemeMainBackgroundColor=#FF262626
@@ -62,7 +61,6 @@ ThemeDropDownBorderBackground=#FF2E2E34
 ### Inverted colors
 ```
 # UnityLauncherPro inverted colors
-# UnityLauncherPro default skin colors
 ThemeDarkestBackground=#FFEDEDED
 ThemeDarkMenuBar=#FFF3F3F3
 ThemeMainBackgroundColor=#FFD9D9D9
