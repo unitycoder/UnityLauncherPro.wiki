@@ -13,6 +13,7 @@
 - F2: Rename project (only if enabled in settings)
 - Alt+E : Open Explorer for current project folder
 - ALT+Q : Kill selected project Unity (if launched from here)
+- Hold Left Shift Down : When opening project from Explorer, to force version select window open
 
 ### Optional Settings
 - Minimize to tray : When window is minimized, hides application into taskbar icon area
