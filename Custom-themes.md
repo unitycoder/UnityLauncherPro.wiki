@@ -8,6 +8,8 @@ Copy paste the default colors below into yourtheme.ini<br>
 Then modify those html hex colors, and apply theme from Settings tab. <br>
 NOTE: colors are in this order #FF112233 > FF = Alpha, 11 = Red, 22 = Green, 33 = Blue
 
+ThemeEditor is being build here: https://github.com/unitycoder/UnityLauncherPro/issues/63
+
 ## Theme file structure
 
 Regular ini ascii file is used.<br>
