@@ -48,6 +48,7 @@ Unity Hub 2.x vs UnityLauncherPro
 |Launcher doesn't lock project folder|❌|✅|Hub needs to be closed, if want to delete project folder|
 |Rename project title|❌|✅|Option to: Set custom project name (not renaming project folder), saved into ProjectName.txt|
 |Take project name from ProductName|❌|✅|Option to: read project title from Player settings, product name|
+|Build-in Theme Editor|❌|✅||
 
 
 -----------------------------------------
