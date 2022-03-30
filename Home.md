@@ -44,5 +44,5 @@ This is needed, if you want to use the 1-click ADB Logcat button
 - Click "Environment variables"
 - System variables, select "PATH", click EDIT
 - Click NEW, browse for your ADB folder (if you have installed it manually, it can be like C:\sdk\Android\android-sdk\platform-tools")
-- Save, close windows
+- Save, close those windows
 - Restart UnityLauncherPRO
