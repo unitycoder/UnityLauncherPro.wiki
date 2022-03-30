@@ -37,3 +37,12 @@
 - Project name:
     - Folder or ProjectName.txt : Takes project title from project folder, or from if ProjectSettings/ProjectName.txt if it exists
     - Settings ProductName : Takes project title from Project player settings ProductName field
+
+### Setting ADB to be available from PATH variable
+This is needed, if you want to use the 1-click ADB Logcat button
+- Type Environment in Windows start menu to open "Edit the system environment variables"
+- Click "Environment variables"
+- System variables, select "PATH", click EDIT
+- Click NEW, browse for your ADB folder (if you have installed it manually, it can be like C:\sdk\Android\android-sdk\platform-tools")
+- Save, close windows
+- Restart UnityLauncherPRO
