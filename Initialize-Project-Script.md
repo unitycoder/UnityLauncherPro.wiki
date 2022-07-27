@@ -6,7 +6,7 @@ You can use custom project initialization scripts (these are copied into New Pro
 - Copy "InitializeProject.cs" file into UnityLauncherPro/Scripts/ folder<br>
 ![image](https://user-images.githubusercontent.com/5438317/181207143-b5c05d58-591a-489c-b1c0-c3391e6cbc5a.png)
 - Enable init script from Settings tab (and check that filename matches):<br>
-![image](https://user-images.githubusercontent.com/5438317/181207383-78b0e281-d680-4529-b4f7-a20a1808fffb.png)
+![image](https://user-images.githubusercontent.com/5438317/181208580-64295a7e-a2a3-4d4c-bd8f-0ae9d521dec5.png)
 - Now Create New Project and when launched, it should execute this script (using editor argument: -executeMethod UnityLauncherProTools.InitializeProject.Init)
 - NOTE: if you use your own scripts, make sure the NameSpace is "UnityLauncherProTools", Class is "InitializeProject", and Method is "Init"
 
