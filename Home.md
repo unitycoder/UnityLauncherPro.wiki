@@ -1,5 +1,8 @@
 # Instructions
 
+### Video (download & initial setup)
+- https://www.youtube.com/watch?v=N3X9W430Kj0
+
 ### Setup
 - After first run, you need to set "Unity Installation Parent Folders". This is list of folders, under which you have Unity's installed. (launcher will search each folder for Unity editor.exe)
 - For example, if you have installed your Unity versions under "D:\Program Files\", Browse and add that folder (you can add multiple locations too)
