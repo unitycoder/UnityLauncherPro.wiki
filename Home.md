@@ -1,6 +1,6 @@
 # Instructions
 
-### Video (download & initial setup)
+### Video Guide (doing initial setup)
 - https://www.youtube.com/watch?v=N3X9W430Kj0
 
 ### Setup
