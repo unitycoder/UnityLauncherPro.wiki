@@ -49,7 +49,7 @@ Unity Hub 2.x vs UnityLauncherPro
 |Take project name from ProductName|❌|✅|Option to: read project title from Player settings, product name|
 |Build-in Theme Editor|❌|✅||
 |Open source|❌|✅||
-|More than 40 recent projects|❌|✅||
+|More than 40 recent projects|❌|✅|Finally!|
 |Webgl default port option|❌|✅||
 |Install&Run last build APK to device|❌|✅||
 |Custom project init script|❌|✅|Info: https://github.com/unitycoder/UnityLauncherPro/wiki/Initialize-Project-Script|
