@@ -25,7 +25,7 @@ Unity Hub 2.x vs UnityLauncherPro
 |Custom commandline arguments for project|✅*|✅|*Hub: Args not visible in the main window|
 |View Unity release notes|❌|✅|1-click|
 |View list of all unity releases|❌|✅|old and new|
-|View last build report|❌|✅|1-click|
+|View build reports|❌|✅|1-click|
 |Unity Learn tutorials & projects|✅|❌||
 |Project templates|✅|✅|HDRP, URP, Starter templates|
 |Streamer Mode|❌|✅|Hides project folders and names|
@@ -34,7 +34,6 @@ Unity Hub 2.x vs UnityLauncherPro
 |Auto-updater|✅|❌||
 |Installer|✅|❌||
 |Uninstaller|✅|❌||
-|Custom styles|❌|✅|Customize colors for the window/UI|
 |WebGL server startup|❌|✅|Launches web server to view WebGL builds locally|
 |Platform (buildTarget) selection|✅*|✅|Hub doesn't display current platform in the list|
 |No tracking|❌|✅|No calling home|
@@ -43,14 +42,20 @@ Unity Hub 2.x vs UnityLauncherPro
 |Language selection|✅|❌||
 |Human friendly last modified date|✅|✅||
 |Custom last modified date format|❌|✅||
-|Minimize to tray on autostart|❌|✅||
+|Minimize to tray on auto-start|❌|✅||
 |Show project count per Unity version|❌|✅||
 |Launcher doesn't lock project folder|❌|✅|Hub needs to be closed, if want to delete project folder|
 |Rename project title|❌|✅|Option to: Set custom project name (not renaming project folder), saved into ProjectName.txt|
 |Take project name from ProductName|❌|✅|Option to: read project title from Player settings, product name|
 |Build-in Theme Editor|❌|✅||
-
-
+|Open source|❌|✅||
+|More than 40 recent projects|❌|✅||
+|Webgl default port option|❌|✅||
+|Install&Run last build APK to device|❌|✅||
+|Custom project init script|❌|✅|Info: https://github.com/unitycoder/UnityLauncherPro/wiki/Initialize-Project-Script|
+|Create project shortcut to desktop|❌|✅|From projects context menu|
+|Show Plastic branch name|❌|✅||
+|Batch build to iOS/Android|❌|✅|From projects context menu|
 -----------------------------------------
 
 
