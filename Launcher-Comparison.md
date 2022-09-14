@@ -52,7 +52,7 @@ Unity Hub 2.x vs UnityLauncherPro
 |More than 40 recent projects|❌|✅|Finally!|
 |Webgl default port option|❌|✅||
 |Install&Run last build APK to device|❌|✅||
-|Custom project init script|❌|✅|Info: https://github.com/unitycoder/UnityLauncherPro/wiki/Initialize-Project-Script|
+|Custom project init script|❌|✅|[Init script info](https://github.com/unitycoder/UnityLauncherPro/wiki/Initialize-Project-Script)|
 |Create project shortcut to desktop|❌|✅|From projects context menu|
 |Show Plastic branch name|❌|✅||
 |Batch build to iOS/Android|❌|✅|From projects context menu|
