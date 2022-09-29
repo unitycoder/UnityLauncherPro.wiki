@@ -57,6 +57,8 @@ Unity Hub 2.x vs UnityLauncherPro
 |Show Plastic branch name|❌|✅||
 |Batch build to iOS/Android|❌|✅|From projects context menu|
 |Search path also|❌|✅|Option to search path string|
+|Mac version|✅|❌||
+|Linux version|✅|❌||
 -----------------------------------------
 
 
