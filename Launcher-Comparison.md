@@ -56,6 +56,7 @@ Unity Hub 2.x vs UnityLauncherPro
 |Create project shortcut to desktop|❌|✅|From projects context menu|
 |Show Plastic branch name|❌|✅||
 |Batch build to iOS/Android|❌|✅|From projects context menu|
+|Search path also|❌|✅|Option to search path string|
 -----------------------------------------
 
 
