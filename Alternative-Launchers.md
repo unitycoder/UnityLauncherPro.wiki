@@ -1,4 +1,5 @@
 - (Mac,Win,Linux, updated) https://github.com/Ravbug/UnityHubNative
+- (bash script, updated) https://github.com/shana/open-unity
 - (macOS, updated 2020) https://github.com/ryanslikesocool/Unity-Hub-Swift
 - (not updated) https://github.com/hagish/unity-launcher
 - (not updated) https://github.com/HolyShovelSoft/UnityLauncher
