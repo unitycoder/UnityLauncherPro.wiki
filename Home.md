@@ -49,3 +49,6 @@ This is needed, if you want to use the 1-click ADB Logcat button
 - Click NEW, browse for your ADB folder (if you have installed it manually, it can be like C:\sdk\Android\android-sdk\platform-tools")
 - Save, close those windows
 - Restart UnityLauncherPRO
+
+### Tips
+- If you install all your Unity Editors under single folder, scanning the editors at startup could be faster (since every folder inside "installation folders" is checked if it contains unity.exe), so try using "c:\program files\U\unity2022_1" instead of default "c:\program files\unity2022_1", so then only folders inside "c:\program files\U\*" are scanned for editors.
