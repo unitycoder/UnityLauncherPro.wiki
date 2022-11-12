@@ -10,13 +10,13 @@
 
 
 ### Special Keys
-- Return/Enter: Open selected project
-- ESC: Clear search
-- F5: Depends on current tab. Refresh project/editor/updates list.
-- F2: Rename project (only if enabled in settings)
-- Alt+E : Open Explorer for current project folder
-- ALT+Q : Kill selected project Unity (if launched from here)
-- Hold Left Shift Down : When opening project from Explorer, to force version select window open
+- **Return/Enter**: Open selected project
+- **ESC**: Clear search
+- **F5**: Refresh. (Depends on current tab. Refresh project/editor/updates list)
+- **F2**: Rename project title (only if enabled in settings)
+- **Alt+E** : Open Explorer for current recent project or editor folder
+- **ALT+Q** : Kill selected project Unity (if it was launched from here)
+- **Hold Left Shift Down** : When opening project from Explorer, to force Unity Version select window open
 
 ### Optional Settings
 - Minimize to tray : When window is minimized, hides application into taskbar icon area
@@ -40,6 +40,12 @@
 - Project name:
     - Folder or ProjectName.txt : Takes project title from project folder, or from if ProjectSettings/ProjectName.txt if it exists
     - Settings ProductName : Takes project title from Project player settings ProductName field
+- ABD args: ADB commandline arguments
+- Shortcut .bat files folder: If you create shortcut for project, .bat launch files are saved here
+- Use Init script for new projects: Your init file (must be inside application /Script/ folder) https://github.com/unitycoder/UnityInitializeProject
+- Patch Hub editors.json: If want to install modules from Unity Hub https://github.com/unitycoder/UnityLauncherPro/issues/23
+- Initial webgl server port: When launching unity local webglserver, uses this port, if not available then +1
+- Maximum recent projects count: How many recent projects you want to keep (Unity Hub maximum is 40)
 
 ### Setting ADB to be available from PATH variable
 This is needed, if you want to use the 1-click ADB Logcat button
