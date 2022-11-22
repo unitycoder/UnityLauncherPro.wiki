@@ -1,4 +1,7 @@
+Alternatives to [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe)
+
 ### Updated
+- https://github.com/unitycoder/UnityLauncherPro (windows only)
 - https://github.com/Ravbug/UnityHubNative (c++, Mac,Win,Linux)
 - https://github.com/shana/open-unity (bash script)
 - https://github.com/microsoft/unitysetup.powershell (powershell script)
@@ -14,3 +17,8 @@
 - (archived) https://github.com/firestack/UnityMultiLauncher
 - (last update 2017) https://github.com/JulianDeclercq/Unity-Version-Launcher
 - (archived) https://github.com/QwertyQaz414/UnityLauncher
+
+### Old Unity Hub versions
+- (Download from archive, win) https://web.archive.org/web/20220000000000*/https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe
+- (Download from archive, mac) https://web.archive.org/web/20220000000000*/https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.dmg
+<br>*Note: Need to disable autoupdate (search forums for tips https://forum.unity.com/threads/a-new-hub-release-is-now-available.1222974/page-2#post-7848144 )
