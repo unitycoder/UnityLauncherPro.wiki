@@ -1,8 +1,8 @@
 Alternatives to [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe)
 
 ### Updated
-- https://github.com/unitycoder/UnityLauncherPro (windows only)
-- https://github.com/Ravbug/UnityHubNative (c++, Mac,Win,Linux)
+- https://github.com/unitycoder/UnityLauncherPro (windows only - wpf c#)
+- https://github.com/Ravbug/UnityHubNative (Mac,Win,Linux - c++)
 - https://github.com/shana/open-unity (bash script)
 - https://github.com/microsoft/unitysetup.powershell (powershell script)
 
