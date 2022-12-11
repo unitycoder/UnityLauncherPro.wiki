@@ -16,7 +16,7 @@
 - **F2**: Rename project title (only if enabled in settings)
 - **Alt+E** : Open Explorer for current recent project or editor folder
 - **ALT+Q** : Kill selected project Unity (if it was launched from here)
-- **Hold Left Shift Down** : When opening project from Explorer, to force Unity Version select window open
+- **Hold Left Shift Down** : When opening project from Explorer, to force Unity Version select window open (useful if you want to see what version this project is, or want to upgrade it and its not in recent projects list)
 
 ## Settings
 ![image](https://user-images.githubusercontent.com/5438317/206923022-4b4bb8ed-0351-408f-b1d3-82bd6eefbc45.png)
