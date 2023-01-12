@@ -1,4 +1,3 @@
-**(27.07.2022) Available currently for DEV branch only)**<br>
 You can use custom project initialization scripts (these are copied into New Project and executed at first launch).
 
 ### GUIDE
