@@ -31,9 +31,9 @@ Unity Hub 2.x vs UnityLauncherPro
 |Streamer Mode|❌|✅|Hides project folders and names|
 |Easy project upgrade|❌|✅|Launcher offers next higher Unity version|
 |1-click browse persistentDataPath|❌|✅|Opens Application.persistentDataPath folder for selected project|
-|Auto-updater|✅|❌|For the hub|
-|Installer|✅|❌|For the hub|
-|Uninstaller|✅|❌|For the hub|
+|Auto-update Hub|✅|❌|For the hub|
+|Install Hub|✅|❌|For the hub|
+|Uninstaller for Hub|✅|❌|For the hub|
 |WebGL server startup|❌|✅|Launches web server to view WebGL builds locally|
 |Platform (buildTarget) selection|✅*|✅|Hub doesn't display current platform in the list|
 |No tracking|❌|✅|No calling home|
