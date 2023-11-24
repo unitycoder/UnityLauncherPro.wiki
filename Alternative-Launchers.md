@@ -5,6 +5,7 @@ Alternatives to [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityH
 - https://github.com/Ravbug/UnityHubNative (Mac,Win,Linux - c++)
 - https://github.com/shana/open-unity (bash script)
 - https://github.com/microsoft/unitysetup.powershell (powershell script)
+- https://github.com/ALEXWARELLC/HubV2 (c#, WIP)
 
 ### Not updated
 - (macOS, last update 2020) https://github.com/ryanslikesocool/Unity-Hub-Swift
