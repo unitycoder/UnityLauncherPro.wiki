@@ -22,42 +22,42 @@
 ![image](https://user-images.githubusercontent.com/5438317/206923022-4b4bb8ed-0351-408f-b1d3-82bd6eefbc45.png)
 
 ### Projects
-- Search project path also (searches matches from project path also, useful if want to search by folder name)
-- Enable Project title rename F2 (Doesn't rename project folder, but saves custom title in ProjectSettings/ProjectName.txt)
-- Show current target platform : Shows platform column in project list
-- Enable platform selection : enables dropdown in the project list to switch platform
-- Show commandline arguments column : Shows olumn for custom project commandline params
-- Show git branch column : Shows column for project git branch info and option for "Check for Plastic branch"
-- Ask name for New Project : If disabled, uses automatic quick project naming
-- Show projects that don't exist on disk : List in recent projects, even if the project folder is missing (useful for remembering where you had the project that was moved elsewhere in folders)
-- Project name:
+- **Search project path also** : Search matches from project path, useful if want to search by folder name
+- **Enable Project title rename F2** : Doesn't rename actual file project folder, but saves custom title in ProjectSettings/ProjectName.txt
+- **Show current target platform** : Shows platform column in project list
+- **Enable platform selection** : enables dropdown in the project list to switch platform
+- **Show commandline arguments column** : Shows olumn for custom project commandline params
+- **Show git branch column** : Shows column for project git branch info and option for "Check for Plastic branch"
+- **Ask name for New Project** : If disabled, uses automatic quick project naming
+- **Show projects that don't exist on disk** : List in recent projects, even if the project folder is missing (useful for remembering where you had the project that was moved elsewhere in folders)
+- **Project name**:
     - Folder or ProjectName.txt : Takes project title from project folder, or from if ProjectSettings/ProjectName.txt if it exists
     - Settings ProductName : Takes project title from Project player settings ProductName field
-- Maximum Recent projects count (unity limit is 40 recent projects, projects over that are saved into app settings)
-- Use Init script for new projects: Your init file (must be inside application /Script/ folder) https://github.com/unitycoder/UnityInitializeProject and https://github.com/unitycoder/UnityLauncherPro/wiki/Initialize-Project-Script
-- Root Folder for New Projects : When you click &quot;Create Project&quot; in main page, new project is generated under this path+UnityVersion (eg. /2017a/)
-- WebGL Relative Build Path (inside Builds/) : For running webgl server on selected project, you can set additional folder where your webgl builds usually are, so that browser will automatically open the build index.html
+- **Maximum Recent projects count** : Original Unity limit was 40 recent projects, projects over that are saved into app settings
+- **Use Init script for new projects** : Your init file (must be inside application /Script/ folder) https://github.com/unitycoder/UnityInitializeProject and https://github.com/unitycoder/UnityLauncherPro/wiki/Initialize-Project-Script
+- **Root Folder for New Projects** : When you click &quot;Create Project&quot; in main page, new project is generated under this path+UnityVersion (eg. /2017a/)
+- **WebGL Relative Build Path** (inside Builds/) : For running webgl server on selected project, you can set additional folder where your webgl builds usually are, so that browser will automatically open the build index.html
 
 ### UI
-- Use human friendly last modified date: Displays last modified date as "9 minutes ago, 2 days ago" etc.
-- Date format: set your custom date formatting string here (textbox is colored red, if its invalid) See [reference](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
-- Load custom theme : You can set your custom theme file here https://github.com/unitycoder/UnityLauncherPro/wiki/Custom-themes
+- **Use human friendly last modified date** : Displays last modified date as "9 minutes ago, 2 days ago" etc.
+- **Date format** : set your custom date formatting string here (textbox is colored red, if its invalid) See [reference](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
+- **Load custom theme** : You can set your custom theme file here https://github.com/unitycoder/UnityLauncherPro/wiki/Custom-themes
 
 ### General
-- Minimize to tray : When window is minimized, hides application into taskbar icon area
-- Close after opening project : Closes launcher after running project (not really useful)
-- Close after launching from Explorer : Close launcher after running from commandline or Explorer (recommended)
-- Allow single instance only : Activates already running instance, instead of starting new exe (not working if app is minimized in taskbar)
-- Streamer mode : Hide project names and folders (if you are recording your desktop view for example)
+- **Minimize to tray** : When window is minimized, hides application into taskbar icon area
+- **Close after opening project** : Closes launcher after running project (not really useful)
+- **Close after launching from Explorer** : Close launcher after running from commandline or Explorer (recommended)
+- **Allow single instance only** : Activates already running instance, instead of starting new exe (not working if app is minimized in taskbar)
+- **Streamer mode** : Hide project names and folders (if you are recording your desktop view for example)
 
 ### System
-- Register Explorer context menu : Install registry entry for Explorer context menu (Recommended, it helps a lot)
-- Run this app automatically on startup : adds registry entry to run at start (and optionally as minimized)
-- Initial webgl server port: When launching unity local webglserver, uses this port, if not available then +1
-- Shortcut .bat files folder: If you create shortcut for project, .bat launch files are saved here
+- **Register Explorer context menu** : Install registry entry for Explorer context menu (Recommended, it helps a lot)
+- **Run this app automatically on startup** : adds registry entry to run at start (and optionally as minimized)
+- **Initial webgl server port** : When launching unity local webglserver, uses this port, if not available then +1
+- **Shortcut .bat files folder** : If you create shortcut for project, .bat launch files are saved here
 - ABD args: ADB commandline arguments
-- Patch Hub editors.json: If want to install modules from Unity Hub https://github.com/unitycoder/UnityLauncherPro/issues/23
-- Maximum recent projects count: How many recent projects you want to keep (Unity Hub maximum is 40)
+- **Patch Hub editors.json** : If want to install modules from Unity Hub https://github.com/unitycoder/UnityLauncherPro/issues/23
+- **Maximum recent projects count** : How many recent projects you want to keep (Unity Hub maximum is 40)
 
 ### Setting ADB to be available from PATH variable
 This is needed, if you want to use the 1-click ADB Logcat button
