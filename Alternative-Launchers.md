@@ -6,7 +6,6 @@ Alternatives to [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityH
 - https://github.com/t-mat/OpenUnityProject (batch script)
 - https://github.com/shana/open-unity (bash script)
 - https://github.com/microsoft/unitysetup.powershell (powershell script)
-- https://github.com/ALEXWARELLC/HubV2 (c#, WIP)
 
 ### Not updated
 - (macOS, last update 2020) https://github.com/ryanslikesocool/Unity-Hub-Swift
@@ -19,6 +18,7 @@ Alternatives to [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityH
 - (archived) https://github.com/firestack/UnityMultiLauncher
 - (last update 2017) https://github.com/JulianDeclercq/Unity-Version-Launcher
 - (archived) https://github.com/QwertyQaz414/UnityLauncher
+- (deleted) https://github.com/ALEXWARELLC/HubV2 (c#, WIP)
 
 ### Old Unity Hub versions
 - (Download from archive, win) https://web.archive.org/web/20220000000000*/https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe
