@@ -11,7 +11,7 @@ You can use custom project initialization scripts (these are copied into New Pro
 - After init script has completed, it will delete itself
 
 ### Customization Guide
-- If you want to make your own init script, you can modify my base script
+- If you want to make your own init script, you can modify my base script https://github.com/unitycoder/UnityInitializeProject/blob/main/Assets/Editor/InitializeProject.cs
 - You can assign your new local InitializeProject.cs location in that field or add online hosted script URL (and press Fetch to download it)
 - NOTE: if you use your own scripts, make sure the NameSpace is "UnityLauncherProTools", Class is "InitializeProject", and Method is "Init"
 - You can assign your commonly used .unitypackages in the Init Script window (Click Select Assets). These values are saved into EditorPrefs
