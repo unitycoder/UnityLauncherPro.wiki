@@ -3,11 +3,15 @@
 ## Video Guide (doing initial setup)
 - https://www.youtube.com/watch?v=N3X9W430Kj0
 
-## Setup
-- After first run, you need to set "Unity Installation Parent Folders". This is list of folders, under which you have Unity's installed. (Launcher will then search for any "\UnityXYZ\Editor.exe"-files)
-- For example: if you have installed Unity versions under "C:\Program Files\Unity\Hub\Editor" or "D:\Program Files\", Browse and add that folder (you can add multiple root folders, if you have unity versions installed on other drives)
-- ![image](https://user-images.githubusercontent.com/5438317/206923060-5f70a0d8-f702-4af2-a275-c3d625b23fba.png)
-
+## Getting Started : Initial Setup
+- Download latest Release, UNZIP it and run UnityLauncher.exe (there is no installer, its standalone executable)
+- If you cannot start exe, need to Unblock it first. Right click on the Exe file, Select Properties and Check [x] Unblock box and press Apply
+![image](https://github.com/unitycoder/UnityLauncherPro/assets/5438317/a9953814-89d2-41d2-adc1-a55c58986cda)
+- On the first run, go to Settings Tab
+- Assign "Unity Installation Parent Folders". This is list of folders, under which your Unity installations are located
+- Launcher will then search for any "YourParentFolder\UnityXYZ\Editor\Unity.exe"-files
+- For example: if you have installed Unity versions under "C:\Program Files\Unity\Hub\Editor" or "C:\Program Files\", Browse and Add that "root" folder (you can add multiple folders, if you have unity versions installed on other drives)
+- Example image: I have unity installation folders below these locations ![image](https://user-images.githubusercontent.com/5438317/206923060-5f70a0d8-f702-4af2-a275-c3d625b23fba.png)
 
 ## Special Keys
 - **Return/Enter**: Open selected project
