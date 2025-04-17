@@ -61,6 +61,7 @@ Unity Hub 2.x vs UnityLauncherPro
 |Linux version|✅|❌||
 |Download all versions since 5.0|❌|✅||
 |Download alpha versions before they appear in Unity releases list|❌|✅||
+|Download modules to older versions|❌|✅||
 -----------------------------------------
 
 
