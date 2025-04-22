@@ -36,8 +36,11 @@
 - **Enable platform selection** : enables dropdown in the project list to switch platform
 - **Show commandline arguments column** : Shows column for custom project commandline params
 - **Show git branch column** : Shows column for project git branch info and option for "Check for Plastic branch"
+- **Search Parent Folders for branch info** : Check parent folder for branch info (for example if your unity project is part of another project, its not in the root folder)
 - **Ask name for New Project** : If disabled, uses automatic quick project naming
+- **Show SRP column** : Displays Render Pipeline column
 - **Show projects that don't exist on disk** : List in recent projects, even if the project folder is missing (useful for remembering where you had the project that was moved elsewhere in folders)
+- **Maximum recent projects count** : How many recent projects you want to keep (Unity Hub maximum is 40)
 - **Project name**:
     - Folder or ProjectName.txt : Takes project title from project folder, or from if ProjectSettings/ProjectName.txt if it exists
     - Settings ProductName : Takes project title from Project player settings ProductName field
@@ -55,7 +58,10 @@
 - **Minimize to tray** : When window is minimized, hides application into taskbar icon area
 - **Close after opening project** : Closes launcher after running project (not really useful)
 - **Close after launching from Explorer** : Close launcher after running from commandline or Explorer (recommended)
-- **Allow single instance only** : Activates already running instance, instead of starting new exe (not working if app is minimized in taskbar)
+- **Allow single instance only** : Activates already running instance, instead of starting another application instance
+- **Use Unity Alpha Release Notes Site (only for final versions)** : Displays release notes here https://alpha.release-notes.ds.unity3d.com
+- **Use Unofficial Release Watch List (for latest downloads)** : Checks recent releases from https://github.com/unitycoder/UnofficialUnityReleasesWatcher/blob/main/unity-releases.md
+- **Disable UnityHub launch at Editor start** : Creates dummy UnityHub IPC port to disable hub from starting (This will cause you to be logged out in Editor)
 - **Streamer mode** : Hide project names and folders (if you are recording your desktop view for example)
 
 ### System
@@ -65,7 +71,6 @@
 - **Shortcut .bat files folder** : If you create shortcut for project, .bat launch files are saved here
 - ABD args: ADB commandline arguments
 - **Patch Hub editors.json** : If want to install modules from Unity Hub https://github.com/unitycoder/UnityLauncherPro/issues/23
-- **Maximum recent projects count** : How many recent projects you want to keep (Unity Hub maximum is 40)
 
 ### Setting ADB to be available from PATH variable
 This is needed, if you want to use the 1-click ADB Logcat button
