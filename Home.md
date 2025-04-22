@@ -16,6 +16,10 @@
 ## Special Keys
 - **Return/Enter**: Open selected project
 - **ESC**: Clear search
+- **Arrow Keys** : Move in the recent projects grid (up/down for rows and left/right for cells)
+- **Page Up/Down** : Jump page in the recent projects grid
+- **Home/End** : Go to first/last item in the recent projects grid
+- **Del** : Remove selected project from the list (Only removes item from list, doesn't delete folder from disk)
 - **F5**: Refresh. (Depends on current tab. Refresh project/editor/updates list)
 - **F2**: Rename project title (only if enabled in settings)
 - **Alt+E** : Open Explorer for current recent project or editor folder
