@@ -27,7 +27,7 @@
 - **Hold Left Shift Down** : When opening project from Explorer, to force Unity Version select window open (useful if you want to see what version this project is, or want to upgrade it and its not in recent projects list)
 
 ## Settings
-![Image](https://github.com/user-attachments/assets/e5f79e61-95e7-4792-92e2-616f76d601ed)
+![Image](https://github.com/user-attachments/assets/fa4e004a-f3c6-47d5-996f-9b603048ad18)
 
 ### Projects
 - **Search project path also** : Search matches from project path, useful if want to search by folder name
