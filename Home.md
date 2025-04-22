@@ -27,14 +27,14 @@
 - **Hold Left Shift Down** : When opening project from Explorer, to force Unity Version select window open (useful if you want to see what version this project is, or want to upgrade it and its not in recent projects list)
 
 ## Settings
-![image](https://user-images.githubusercontent.com/5438317/206923022-4b4bb8ed-0351-408f-b1d3-82bd6eefbc45.png)
+![Image](https://github.com/user-attachments/assets/e5f79e61-95e7-4792-92e2-616f76d601ed)
 
 ### Projects
 - **Search project path also** : Search matches from project path, useful if want to search by folder name
 - **Enable Project title rename F2** : Doesn't rename actual file project folder, but saves custom title in ProjectSettings/ProjectName.txt
 - **Show current target platform** : Shows platform column in project list
 - **Enable platform selection** : enables dropdown in the project list to switch platform
-- **Show commandline arguments column** : Shows olumn for custom project commandline params
+- **Show commandline arguments column** : Shows column for custom project commandline params
 - **Show git branch column** : Shows column for project git branch info and option for "Check for Plastic branch"
 - **Ask name for New Project** : If disabled, uses automatic quick project naming
 - **Show projects that don't exist on disk** : List in recent projects, even if the project folder is missing (useful for remembering where you had the project that was moved elsewhere in folders)
