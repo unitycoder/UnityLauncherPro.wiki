@@ -62,7 +62,7 @@
 - **Use Unity Alpha Release Notes Site (only for final versions)** : Displays release notes here https://alpha.release-notes.ds.unity3d.com
 - **Use Unofficial Release Watch List (for latest downloads)** : Checks recent releases from https://github.com/unitycoder/UnofficialUnityReleasesWatcher/blob/main/unity-releases.md
 - **Disable UnityHub launch at Editor start** : Creates dummy UnityHub IPC port to disable hub from starting (This will cause you to be logged out in Editor)
-- **Streamer mode** : Hide project names and folders (if you are recording your desktop view for example)
+- **Streamer mode** : Hide project names and folders (if you want to hide project names during screen recording)
 
 ### System
 - **Register Explorer context menu** : Install registry entry for Explorer context menu (Recommended, it helps a lot)
