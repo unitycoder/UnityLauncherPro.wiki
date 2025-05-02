@@ -4,7 +4,7 @@
 - https://www.youtube.com/watch?v=N3X9W430Kj0
 
 ## Getting Started : Initial Setup
-- Download latest Release, UNZIP it and run UnityLauncher.exe (there is no installer, its standalone executable)
+- Download latest Release, unzip it and run UnityLauncher.exe (there is no installer, its standalone executable)
 - If you cannot start exe, need to Unblock it first. Right click on the Exe file, Select Properties and Check [x] Unblock box and press Apply<br>
 ![image](https://github.com/unitycoder/UnityLauncherPro/assets/5438317/a9953814-89d2-41d2-adc1-a55c58986cda)
 - On the first run, go to Settings Tab
