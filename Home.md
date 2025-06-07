@@ -33,6 +33,7 @@
 - **Search project path also** : Search matches from project path, useful if want to search by folder name
 - **Enable Project title rename F2** : Doesn't rename actual file project folder, but saves custom title in ProjectSettings/ProjectName.txt
 - **Show current target platform** : Shows platform column in project list
+- ![image](https://github.com/user-attachments/assets/008ba5ed-e013-4325-86ec-230ef5987968) 
 - **Enable platform selection** : enables dropdown in the project list to switch platform
 - **Show commandline arguments column** : Shows column for custom project commandline params
 - **Show git branch column** : Shows column for project git branch info and option for "Check for Plastic branch"
@@ -62,7 +63,9 @@
 - **Use Unity Alpha Release Notes Site (only for final versions)** : Displays release notes here https://alpha.release-notes.ds.unity3d.com
 - **Use Unofficial Release Watch List (for latest downloads)** : Checks recent releases from https://github.com/unitycoder/UnofficialUnityReleasesWatcher/blob/main/unity-releases.md
 - **Disable UnityHub launch at Editor start** : Creates dummy UnityHub IPC port to disable hub from starting (This will cause you to be logged out in Editor)
-- **Streamer mode** : Hide project names and folders (if you want to hide project names during screen recording)
+- **Streamer mode** : Hide project name, folders and branch (if you want to hide those screen recording/streaming)
+- ![image](https://github.com/user-attachments/assets/c4eec7c0-85af-4481-af41-4731c23ea843)
+
 
 ### System
 - **Register Explorer context menu** : Install registry entry for Explorer context menu (Recommended, it helps a lot)
