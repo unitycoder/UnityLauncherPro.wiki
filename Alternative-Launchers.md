@@ -21,6 +21,7 @@ Alternatives to [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityH
 - (deleted) https://github.com/ALEXWARELLC/HubV2 (c#, WIP)
 
 ### Old Unity Hub versions
+- https://github.com/jchu634/UnityHubArchive
 - (Download from archive, win) https://web.archive.org/web/20220000000000*/https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe
 - (Download from archive, mac) https://web.archive.org/web/20220000000000*/https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.dmg
 <br>*Note: Need to disable autoupdate (search forums for tips https://forum.unity.com/threads/a-new-hub-release-is-now-available.1222974/page-2#post-7848144 )
