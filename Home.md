@@ -75,6 +75,20 @@
 - ABD args: ADB commandline arguments
 - **Patch Hub editors.json** : If want to install modules from Unity Hub https://github.com/unitycoder/UnityLauncherPro/issues/23
 
+### Recent Projects / Context Menu
+- Copy Unity Version : Copies selected row Unity version to clipboard
+- Copy Project Path : Copies selected row project path to clipboard
+- Show in Explorer : Opens Explorer in the Project folder
+- Open PersistantDataPath : Opens Explorer in the ..AppData\LocalLow\PublisherName\ProjectName folder (player.log file is here)
+- Create ShortCut to Desktop : Creates batch file and shortcut to launch this project directly from the shortcut icon
+- Kill Process : Kills selected Unity instance (if its running)
+- Start WebGL server : Launches webserver with webgl build (if it exists in assigned webgl folder path)
+- Install & Run latest APK : Installs latest APK file to connected Android device (*requires ADB to be on PATH)
+- Build/Android, Build/IOS : Builds project from Commandline (Doesnt work if project is already open in Unity editor)
+- Build/Custom : Runs custom build script (works only if it exists in the project) *https://github.com/unitycoder/UnityLauncherPro/pull/199
+- Tools/Exclude Path from Defender : Runs powershell script to ignore this project folder from Windows Defender
+<img width="241" height="280" alt="image" src="https://github.com/user-attachments/assets/1e8b0154-9d71-4274-ae8e-7362af2e2877" />
+
 ### Setting ADB to be available from PATH variable
 This is needed, if you want to use the 1-click ADB Logcat button
 - Type Environment in Windows start menu to open "Edit the system environment variables"
