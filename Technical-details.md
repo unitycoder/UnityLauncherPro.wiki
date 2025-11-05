@@ -25,3 +25,7 @@ How and what this application does?
 - Tools.LaunchWebGL() runs "SimpleWebServer.exe" from Unity installation folder (this is Unity's own local webgl server)
 - "Mono.exe" is used to launch "SimpleWebServer.exe", as it had some errors if launched directly
 - WebGL launcher also checks for first available port using https://stackoverflow.com/questions/570098/in-c-how-to-check-if-a-tcp-port-is-available/2793289#2793289
+
+### Getting Recent Unity Projects
+- This list is read from Unity Registry `SOFTWARE\Unity Technologies\Unity Editor 5.x`
+- Also list of opened projects are saved into app settings (so that you can have more than 40 projects)
