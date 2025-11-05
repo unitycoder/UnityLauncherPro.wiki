@@ -12,8 +12,10 @@ How and what this application does?
 - Parses "editor.log" for build report data
 
 ### Unity Updates check
-- When you enter "Updates" tab, WebClient downloads list of released unity versions from http://symbolserver.unity3d.com/000Admin/history.txt
-- List is loaded only once per run, unless you press refresh
+- Updates are loaded from https://services.docs.unity.com/release/v1/
+- if you enable [x] Use unofficial releases watch list, then it checks this list https://github.com/unitycoder/UnofficialUnityReleasesWatcher/blob/main/unity-releases.md *but recently unity seems to have blocked most of these leaks
+- Updates List is loaded only once per run, unless you press refresh
+- OLD info: When you enter "Updates" tab, WebClient downloads list of released unity versions from http://symbolserver.unity3d.com/000Admin/history.txt
 
 ### ADB Logcat
 - Launches "cmd.exe /c adb logcat " + adbLogCatArgs
