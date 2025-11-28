@@ -6,6 +6,7 @@ Alternatives to [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityH
 - https://github.com/t-mat/OpenUnityProject (batch script)
 - https://github.com/shana/open-unity (bash script)
 - https://github.com/microsoft/unitysetup.powershell (powershell script)
+- https://github.com/Larusso/unity-version-manager (commandline application to manage unity versions)
 
 ### Not updated
 - (macOS, last update 2020) https://github.com/ryanslikesocool/Unity-Hub-Swift
